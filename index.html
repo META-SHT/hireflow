@@ -64,9 +64,9 @@
   .gallery-nav-btn .g-icon{font-size:1rem;line-height:1}
   .gallery-nav-btn .g-badge{
     position:absolute;top:-7px;right:-7px;min-width:20px;height:20px;padding:0 5px;
-    border-radius:99px;background:#fff;color:#af002d;
+    border-radius:99px;background:#fff;color:#5034bd;
     font-size:.66rem;font-weight:900;display:grid;place-items:center;
-    box-shadow:0 3px 10px rgba(0,0,0,.25);border:1.5px solid #ff7a18;
+    box-shadow:0 3px 10px rgba(0,0,0,.25);border:1.5px solid #a68ff2;
   }
 
   .cta-btn{background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff!important;padding:10px 20px!important;border-radius:11px!important;font-weight:700!important;box-shadow:0 8px 20px -8px rgba(91,61,245,.6)}
@@ -107,10 +107,6 @@
   .hero-card-body{padding:20px 24px}
   .hero-card-body h4{font-size:1rem;font-weight:700;margin-bottom:4px}
   .hero-card-body p{font-size:.85rem;color:var(--muted)}
-  .hero-float{position:absolute;top:1rem;left:1rem;background:var(--card-bg);border:1px solid var(--line);border-radius:16px;padding:14px 18px;box-shadow:var(--shadow-md);display:flex;align-items:center;gap:12px}
-  .hero-float .ico{width:40px;height:40px;border-radius:10px;background:rgba(16,185,129,.12);color:var(--ok);display:grid;place-items:center;font-size:20px}
-  .hero-float b{display:block;font-size:.95rem}
-  .hero-float span{font-size:.75rem;color:var(--muted)}
 
   .stats-bar{max-width:1240px;margin:-30px auto 0;padding:0 28px;position:relative;z-index:2}
   .stats-inner{background:var(--card-bg);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow-md);padding:32px 40px;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
@@ -297,7 +293,7 @@
         <span class="g-icon">📸</span> Галерея <span class="g-badge">6</span>
       </a>
       <a href="#quiz">Тест</a>
-      <a href="#cta" class="cta-btn">Начать бесплатно</a>
+      <a href="#quiz" class="cta-btn">Проверить себя</a>
       <button class="theme-toggle" onclick="toggleTheme()" title="Переключить тему">
         <span class="icon-sun">☀️</span>
         <span class="icon-moon">🌙</span>
@@ -313,7 +309,7 @@
       <h1>Интервью как <span class="grad">метод отбора</span> лучших кандидатов</h1>
       <p class="lead">HireFlow помогает проводить собеседования правильно: от подготовки и анализа работы до пяти этапов интервью и работы над ошибками.</p>
       <div class="hero-actions">
-        <a href="#cta" class="btn-primary">Попробовать бесплатно</a>
+        <a href="#quiz" class="btn-primary">Пройти мини-тест</a>
         <button class="btn-gallery-hero" onclick="openGallery()">
           <span class="g-icon">📸</span> Открыть галерею
         </button>
@@ -325,13 +321,6 @@
         <div class="hero-card-body">
           <h4>Собеседование с кандидатом</h4>
           <p>Полустандартизированное интервью — лучший выбор для отбора</p>
-        </div>
-      </div>
-      <div class="hero-float">
-        <div class="ico">✓</div>
-        <div>
-          <b>5 этапов</b>
-          <span>собеседования</span>
         </div>
       </div>
     </div>
